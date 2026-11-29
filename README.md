@@ -6,6 +6,8 @@
 
 **Real Geist + Industrial Design + Frosted Glass**
 
+![Vertex landing demo](docs/screenshots/landing.png)
+
 A production-ready design system combining Vercel's official Geist Design System with industrial-design-frontend architecture and Oysana-level frosted glass effects.
 
 [Live Demo: Landing](https://yqecea.github.io/vertex/examples/landing.html) · [Dashboard](https://yqecea.github.io/vertex/examples/dashboard.html) · [Preview](https://yqecea.github.io/vertex/examples/preview.html) · [Documentation](docs/DESIGN_SYSTEM.md) · [Component Catalog](docs/GEIST_COMPONENT_CATALOG.md)
